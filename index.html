@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW">
 <head>
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta property="og:title" content="玉里地政事務所">
-    <meta property="og:description" content=" 📢 ClickFix攻擊宣導&#10;🔐 避免不經意被入侵">
-    <meta property="og:url" content="https://ucyuli.github.io/LandSMS/">
-    <title>玉里地政事務所 | ClickFix攻擊宣導</title>
+    <meta property="og:description" content=" 📢 ClickFix資訊安全宣導">
+    <meta property="og:url" content="https://ucyuli.github.io/ClickFix/">
+    <title>玉里地政-ClickFix宣導</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>一按 Enter，木馬就進來了｜假「我不是機器人」驗證防範宣導</title>
 <style>
@@ -156,9 +156,44 @@
   @media print{
     header.hero,.sos,.golden{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   }
+  /* ===== 頂部機關區塊 ===== */
+  html{scroll-behavior:smooth}
+  section[id]{scroll-margin-top:84px}
+  .topbar{position:sticky;top:0;z-index:100;background:#e9eaec;border-bottom:1px solid #d6d8db;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  .tb-in{max-width:1200px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .tb-brand{display:flex;align-items:center;gap:18px;text-decoration:none;min-width:0}
+  .tb-logo{height:58px;width:auto;flex-shrink:0}
+  .tb-title{color:#34495e;font-weight:700;font-size:clamp(18px,2.2vw,26px);letter-spacing:.02em;white-space:nowrap}
+  .tb-nav{list-style:none;margin:0;padding:0;display:flex;gap:clamp(16px,3vw,44px)}
+  .tb-nav a{color:#3c4043;text-decoration:none;font-size:18px;padding:8px 2px;border-bottom:2px solid transparent;white-space:nowrap}
+  .tb-nav a:hover{color:var(--red);border-bottom-color:var(--red)}
+  @media (max-width:1024px){.tb-logo{height:48px}.tb-nav a{font-size:16px}}
+  @media (max-width:760px){
+    section[id]{scroll-margin-top:124px}
+    .tb-in{flex-direction:column;align-items:stretch;gap:6px;padding:8px 16px}
+    .tb-brand{flex-direction:column;align-items:flex-start;gap:4px}
+    .tb-logo{height:42px}
+    .tb-title{font-size:17px}
+    .tb-nav{justify-content:space-between;border-top:1px solid #d6d8db;padding-top:4px}
+    .tb-nav a{font-size:15px}
+  }
+  @media (max-width:480px){.tb-brand{flex-direction:row;align-items:center;gap:10px}.tb-logo{height:34px}.tb-title{font-size:15px;white-space:normal}}
 </style>
 </head>
-<body>
+<body id="top">
+<nav class="topbar" aria-label="網站導覽">
+  <div class="tb-in">
+    <a class="tb-brand" href="#top">
+      <img class="tb-logo" src="https://ws.hl.gov.tw/001/Upload/404/sites/pagebackimage/fff729bd-7167-4ee5-a6b9-98742ea754ce.gif" alt="花蓮縣玉里地政事務所">
+      <span class="tb-title">假驗證碼資訊安全宣導</span>
+    </a>
+    <ul class="tb-nav">
+      <li><a href="#how">攻擊手法</a></li>
+      <li><a href="#avoid">如何避免</a></li>
+      <li><a href="#sos">誤觸處理</a></li>
+    </ul>
+  </div>
+</nav>
 
 <header class="hero">
   <div class="wrap">
@@ -179,7 +214,7 @@
 </div>
 
 <!-- HOW IT WORKS -->
-<section>
+<section id="how">
   <div class="wrap">
     <div class="tag">HOW IT WORKS</div>
     <h2>它是怎麼騙你開門的？</h2>
@@ -229,7 +264,7 @@
 </section>
 
 <!-- HOW TO AVOID (core) -->
-<section>
+<section id="avoid">
   <div class="wrap">
     <div class="tag">HOW TO AVOID</div>
     <h2>如何避免：記住這 7 件事</h2>
@@ -289,7 +324,7 @@
 </section>
 
 <!-- IF CLICKED -->
-<section class="sos">
+<section class="sos" id="sos">
   <div class="wrap">
     <div class="tag" style="color:#ff8a80">ALREADY PRESSED ENTER?</div>
     <h2>已經按下去了？立刻這樣做</h2>
